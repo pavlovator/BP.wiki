@@ -1,4 +1,4 @@
-# (6.3)
+# 6.3.
 * Sekcia data quality issues
 * missing values
 * irregular cardinality
