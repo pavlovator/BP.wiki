@@ -1,6 +1,4 @@
 # 6.3.
-* Sekcia data quality issues
-* missing values
-* irregular cardinality
+* Sekcia data quality issues (missing values, irregular cardinality)
 * sekcia metrics
-* testovanie jednoduchych time series modelov
+* testovanie prveho modelu (Seasonal naïve)
